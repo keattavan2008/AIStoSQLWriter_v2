@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/gopinath/VSCode/JohanDocs/AIStoSQLWriter_v2/AIStoSQLWriter_v2/AIStoSQLWriter_v2/AIStoSQLWriter_v2.csproj": {}
+  },
+  "projects": {
+    "/Users/gopinath/VSCode/JohanDocs/AIStoSQLWriter_v2/AIStoSQLWriter_v2/AIStoSQLWriter_v2/AIStoSQLWriter_v2.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/gopinath/VSCode/JohanDocs/AIStoSQLWriter_v2/AIStoSQLWriter_v2/AIStoSQLWriter_v2/AIStoSQLWriter_v2.csproj",
+        "projectName": "AIStoSQLWriter_v2",
+        "projectPath": "/Users/gopinath/VSCode/JohanDocs/AIStoSQLWriter_v2/AIStoSQLWriter_v2/AIStoSQLWriter_v2/AIStoSQLWriter_v2.csproj",
+        "packagesPath": "/Users/gopinath/.nuget/packages/",
+        "outputPath": "/Users/gopinath/VSCode/JohanDocs/AIStoSQLWriter_v2/AIStoSQLWriter_v2/AIStoSQLWriter_v2/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/gopinath/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.44, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.8.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
